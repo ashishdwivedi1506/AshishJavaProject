@@ -11,7 +11,7 @@ public class FibonacciSeries {
         int n = sc.nextInt();
 
         int first = 0;
-        int second = 1;asdf
+        int second = 1;
 
         System.out.print("Fibonacci Series: ");
 
