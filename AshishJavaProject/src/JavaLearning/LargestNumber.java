@@ -20,7 +20,7 @@ public class LargestNumber {
 
         while (number != 0) {
             int digit = number % 10;
-adsf
+
             if (digit > largest) {
                 largest = digit;
             }
