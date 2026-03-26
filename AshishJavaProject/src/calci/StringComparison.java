@@ -11,7 +11,6 @@ public class StringComparison {
 
 	        System.out.println("Enter second string:");
 	        String str2 = scanner.nextLine();
-
 	        if (str1.equals(str2)) {
 	            System.out.println("Strings are same");
 	        } else {
